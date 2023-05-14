@@ -1,0 +1,14 @@
+# Enchanted Pages
+Enchanted Pages are used to perform magical acts
+## Obtaining
+### Natural Generation
+### Crafting
+|**Names**|**Ingredients**|**Crafting Recipes**|
+|--|--|--|
+|Enchanted Page Empowerment| Feather + Enchanted Page Empowerment + Glow Ink Sac + Paper | Placeholder |
+|Enchanted Page Linger| Feather + Enchanted Page Linger + Glow Ink Sac + Paper | Placeholder |
+|Enchanted Page Soul Missile| Feather + Enchanted Page Soul Missile + Glow Ink Sac + Paper | Placeholder |
+|Enchanted Page Sprout| Feather + Enchanted Page Sprout+ Glow Ink Sac + Paper | Placeholder |
+|Enchanted Page Tempest| Feather + Enchanted Page Tempest + Glow Ink Sac + Paper | Placeholder |
+|Enchanted Page Undying| Feather + Enchanted Page Undying + Glow Ink Sac + Paper | Placeholder |
+|Enchanted Page Updraft| Feather + Enchanted Page Updraft + Glow Ink Sac + Paper | Placeholder |
