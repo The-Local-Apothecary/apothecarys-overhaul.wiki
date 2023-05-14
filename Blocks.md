@@ -8,6 +8,8 @@ The research table drops itself when broken
 |--|--|
 |Grimoire + Candle| Placeholder|
 
-### Usage
+## Usage
 The research table uses the same 3x3 grid as the crafting table but is specialized for the production of magical items. These include both new and vanilla items
 
+# Wooden Pole Base
+The wooden base is utility block used as in rune rituals
