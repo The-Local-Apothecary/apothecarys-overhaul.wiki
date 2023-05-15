@@ -21,6 +21,32 @@ This book's pages hold the secret to the magical power within mundane items.
 |--|--|
 |Enchanted Page Empowerment + Enchanted Page Linger + Enchanted Page Soul Missile + Enchanted Page Sprout + Enchanted Page Tempest + Enchanted Page Undying + Enchanted Page Updraft + Leather| Placeholder |
 
+# Endermite Bottle
+A live endermite has been stored in that
+## Obtaining
+An endermite bottle can be obtained by interacting with an endermite while holding an empty regular glass bottle. The endermite is placed inside the bottle.
+## Usage
+### Crafting Ingredient
+
+|**Ingredients**|**Crafting Recipes**|**Description**|
+|--|--|--|
+|Endermite Bottle + Apple| Placeholder | Crafted using a research table. A glass bottle is returned after crafting|
+
+# Glistening Juice
+A beverage made by infusing honey with experience. It is a must have for an evoker.
+
+## Obtaining
+### Brewing
+|**Ingredients**|**Brewing Recipe**|
+|--|--|
+|Honeycomb + Experience Bottle| Placeholder|
+## Usage
+When drank, the beverage offers:
+* 20 experience points
+* 6 nutrition
+* the glass is returned
+It requires 1.5 seconds to be drank
+
 # Rune Slates
 Rune slates are used in preparation for magical rituals
 
