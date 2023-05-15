@@ -13,6 +13,14 @@ Enchanted Pages are used to perform magical acts
 |Enchanted Page Undying| Feather + Enchanted Page Undying + Glow Ink Sac + Paper | Placeholder |
 |Enchanted Page Updraft| Feather + Enchanted Page Updraft + Glow Ink Sac + Paper | Placeholder |
 
+# Enchanter's Tome
+This book's pages hold the secret to the magical power within mundane items.
+## Obtaining
+### Crafting
+|**Ingredients**|**Crafting Recipes**|
+|--|--|
+|Enchanted Page Empowerment + Enchanted Page Linger + Enchanted Page Soul Missile + Enchanted Page Sprout + Enchanted Page Tempest + Enchanted Page Undying + Enchanted Page Updraft + Leather| Placeholder |
+
 # Rune Slates
 Rune slates are used in preparation for magical rituals
 
