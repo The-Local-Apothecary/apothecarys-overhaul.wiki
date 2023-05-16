@@ -76,7 +76,8 @@ Is a consumable that restores experience.
 |Ingredients| Brewing Recipes|
 |--|--|
 |Glow Ink Sac + Thick Potion| Placeholder|
-|Glow Ink Sac + Mundane Potion | Placeholder|
+|Glow Ink Sac + Mundane Potion| Placeholder|
+|Warped Fungus + Mundane Potion| Placeholder|
 ### Trading
 A soul bottle can be purchased from an alchemist villager. 
 # Rune Slates
