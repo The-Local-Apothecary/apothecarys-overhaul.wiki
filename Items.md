@@ -45,7 +45,20 @@ When drank, the beverage offers:
 * 20 experience points
 * 6 nutrition
 * the glass is returned
+
 It requires 1.5 seconds to be drank
+
+# Glass Bottle
+Glassing are designed to store and deploy materials
+
+### Obtaining
+## Trading
+The glass bottles designed for lingering and splash are bought from the alchemist villager(cleric renamed).
+## Crafting
+The vanilla glass bottle is crafted as per usual
+
+### Usage
+The glass bottle store materials such as potions or specimens.
 
 # Rune Slates
 Rune slates are used in preparation for magical rituals
