@@ -92,6 +92,7 @@ The soul bottle is used to tame soul bottle
 Rune slates are used in preparation for magical rituals
 
 ## Obtaining
+
 ### Natural Generation
 ### Crafting
 
