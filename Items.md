@@ -87,6 +87,7 @@ A soul bottle can be purchased from an alchemist villager.
 |Magma Cream + Soul Bottle| Placeholder|
 ### Taming
 The soul bottle is used to tame soul bottle
+
 # Rune Slates
 Rune slates are used in preparation for magical rituals
 
