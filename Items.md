@@ -60,6 +60,25 @@ The vanilla glass bottle is crafted as per usual
 ### Usage
 The glass bottle store materials such as potions or specimens.
 
+# Slime Bucket
+A small slime stored inside a bucket.
+
+## Obtaining
+You interact with a small slime, while holding an empty bucket in hand. The slime will be placed in the bucket.
+
+## Usage
+The bucket is used to transport slimes as they can be placed down elsewhere.
+# Soul Bottle
+Is a consumable that restores experience.
+
+## Obtaining
+### Brewing
+|Ingredients| Brewing Recipes|
+|--|--|
+|Glow Ink Sac + Thick Potion| Placeholder|
+|Glow Ink Sac + Mundane Potion | Placeholder|
+### Trading
+A soul bottle can be purchased from an alchemist villager. 
 # Rune Slates
 Rune slates are used in preparation for magical rituals
 
