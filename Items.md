@@ -80,6 +80,13 @@ Is a consumable that restores experience.
 |Warped Fungus + Mundane Potion| Placeholder|
 ### Trading
 A soul bottle can be purchased from an alchemist villager. 
+## Usage
+### Brewing Ingredients
+|Ingredients| Brewing Recipes|
+|--|--|
+|Magma Cream + Soul Bottle| Placeholder|
+### Taming
+The soul bottle is used to tame soul bottle
 # Rune Slates
 Rune slates are used in preparation for magical rituals
 
